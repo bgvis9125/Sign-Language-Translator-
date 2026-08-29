@@ -50,18 +50,18 @@ Common dependencies may include:
 This will train the model on the collected dataset and test it for sign prediction.
 
 ## Key Features
-Real-time webcam-based inference
-Self-curated hand-gesture dataset
-Object detection based recognition
-No pre-labelled dataset required
-Live prediction pipeline
+- Real-time webcam-based inference
+- Self-curated hand-gesture dataset
+- Object detection based recognition
+- No pre-labelled dataset required
+- Live prediction pipeline
 
 ## Tech Stack
 Python | OpenCV | TensorFlow | Computer Vision
 
 
 ## Future Improvements
-Expand gesture vocabulary
-Improve robustness under different lighting conditions
-Add continuous sentence-level recognition
-Deploy as a browser-based application
+- Expand gesture vocabulary
+- Improve robustness under different lighting conditions
+- Add continuous sentence-level recognition
+- Deploy as a browser-based application
