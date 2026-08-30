@@ -65,3 +65,7 @@ Python | OpenCV | TensorFlow | Computer Vision
 - Improve robustness under different lighting conditions
 - Add continuous sentence-level recognition
 - Deploy as a browser-based application
+
+## 🤝 Contribute & Collaborate
+
+Want to help make this project more accessible and capable? I’d love to collaborate on future enhancements — open an issue, submit a pull request, or connect with me on [LinkedIn](https://www.linkedin.com/in/bhargavi-singh-671745286/) to work together.
