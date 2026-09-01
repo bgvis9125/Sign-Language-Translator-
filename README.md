@@ -13,6 +13,20 @@ The goal of this project is to build a simple sign language recognition system t
 
 This project is designed as an early prototype and currently supports only a few words. It can be extended later with more gestures, better preprocessing, and real-time sentence generation.
 
+## 🔬 Research Landscape & Project Contribution
+
+| Existing Technology / Approach             | Common Gap / Limitation                                                                                                                    | Sign Language Translator's Contribution                                                           |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| **Pre-labelled sign-language datasets**    | Often require access to established datasets and may not reflect the gestures, users or environments targeted by a particular application. | Builds a **self-curated hand-gesture dataset** directly through webcam capture.                   |
+| **Image-based gesture classifiers**        | Many approaches operate on static images rather than continuous real-time input.                                                           | Implements **real-time webcam-based inference** for continuous gesture recognition.               |
+| **Specialized assistive hardware**         | Hardware-dependent systems can increase deployment cost and accessibility barriers.                                                        | Designed around a standard **webcam**, avoiding the need for specialist sensing hardware.         |
+| **Conventional computer-vision pipelines** | Recognition performance can depend strongly on the quality and consistency of training data.                                               | Creates a project-specific dataset and integrates it directly into the object-detection workflow. |
+| **Offline recognition systems**            | Recognition alone does not necessarily translate into an accessible interactive application.                                               | Combines detection and live inference into an interactive communication-oriented system.          |
+
+### 💡 What Differentiates the Project
+
+The project focuses on an **end-to-end real-time pipeline built around a self-curated dataset**, connecting webcam capture, hand-gesture detection and live inference without requiring specialist hardware.
+
 ## Current Vocabulary
 
 At the moment, the model supports a small number of words, such as:
